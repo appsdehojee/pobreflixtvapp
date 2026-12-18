@@ -20,6 +20,7 @@ Com navegação simples e organizada, você encontra seus conteúdos favoritos c
 - [Baixar app de filmes](https://9max.vip)
 - [Baixar app de sereis](https://9max.vip)
 - [Baixar app de tv](https://9max.vip)
+- [Baixar app de futebol ao vivo](https://9max.vip)
 - 🎬 Ação e aventura.
 - 😂 Comédia.
 - 🎭 Drama.
