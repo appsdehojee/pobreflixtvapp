@@ -1,34 +1,37 @@
-# Pobreflixtv - App de Filmes Series e TV!
-# 🎬 StreamPlay — Filmes, Séries, TV e Futebol Online
+# Pobreflixtv - Filmes, Séries, TV e Futebol Online
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Plataforma-Streaming-red?style=for-the-badge](https://img.shields.io/badge/Plataforma-Streaming-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Filmes-HD-blue?style=for-the-badge](https://img.shields.io/badge/Filmes-HD-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Séries-Online-purple?style=for-the-badge](https://img.shields.io/badge/Séries-Online-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Futebol-Ao%20Vivo-green?style=for-the-badge](https://img.shields.io/badge/Futebol-Ao%20Vivo-green?style=for-the-badge)" /> \</p>
+**Tudo o que você gosta de assistir em um só lugar!**
+
+Uma plataforma de entretenimento digital que reúne filmes, séries, canais de TV e futebol ao vivo em uma experiência completa, moderna e intuitiva.
+
+---
 
 ## 📱 Sobre o Aplicativo
 
-O **StreamPlay** é uma plataforma de entretenimento digital desenvolvida para proporcionar uma experiência completa de streaming, reunindo filmes, séries, canais de televisão e transmissões esportivas em um único aplicativo.
+Tenha acesso a diferentes categorias de entretenimento diretamente pelo seu dispositivo.
 
-Com uma interface moderna, intuitiva e fácil de utilizar, o aplicativo permite explorar diferentes categorias de entretenimento, descobrir novos conteúdos e acompanhar seus eventos esportivos favoritos.
-
-Tudo isso em um só lugar, com praticidade, organização e qualidade de reprodução.
+Com navegação simples e organizada, você encontra seus conteúdos favoritos com facilidade, acompanha eventos esportivos e aproveita uma experiência de streaming em um único aplicativo.
 
 ## 🎥 Filmes
-
-Tenha acesso a uma ampla biblioteca de filmes de diferentes gêneros e categorias.
-
-- Ação e aventura.
-- Comédia.
-- Drama.
-- Terror e suspense.
-- Ficção científica.
-- Romance.
-- Animação e desenhos.
-- Documentários.
-- Filmes nacionais e internacionais.
-- Lançamentos e clássicos.
+- [Assistir Vingadores Doomsday Dublado Online](https://9max.vip/assistir/pobretv-vingadores-doomsday-dublado-1003596--115101114105101050048050054/)
+- [ Assistir Vingadores Doutor Destino Dublado Online](https://9max.vip/assistir/pobretv-vingadores-doutor-destino-dublado-1769016--115101114105101050048050054/)
+- [Assistir Duna Parte Online](https://9max.vip/assistir/pobretv-duna-parte-3-dublado-1170608--109111118105101050048050054/)
+- [Harry Potter Serie Dublado Online](https://9max.vip/assistir/pobretv-harry-potter-serie-dublado-224377--115101114105101050048049056/)
+- [Baixar app de filmes](ttps://9max.vip)
+- [Baixar app de sereis](ttps://9max.vip)
+- [Baixar app de tv](ttps://9max.vip)
+- 🎬 Ação e aventura.
+- 😂 Comédia.
+- 🎭 Drama.
+- 👻 Terror e suspense.
+- 🚀 Ficção científica.
+- ❤️ Romance.
+- 🧸 Animações e desenhos.
+- 🌎 Documentários.
+- 🌍 Filmes nacionais e internacionais.
+- ⭐ Lançamentos e clássicos.
 
 ## 📺 Séries
-
-Explore um catálogo diversificado de séries e programas para todos os gostos.
 
 - Séries nacionais e internacionais.
 - Séries de ação e aventura.
@@ -38,122 +41,131 @@ Explore um catálogo diversificado de séries e programas para todos os gostos.
 - Ficção científica e fantasia.
 - Animes e animações.
 - Temporadas e episódios organizados.
-- Continuação de episódios.
 
 ## 📡 TV Online
 
-Acompanhe uma programação variada de canais de televisão em uma única plataforma.
-
-- Canais de entretenimento.
-- Canais de filmes.
-- Canais de séries.
-- Canais de notícias.
-- Canais infantis.
-- Canais documentários.
-- Canais de variedades.
-- Programação esportiva.
+- 📺 Canais abertos.
+- 🎬 Canais de filmes.
+- 📽️ Canais de séries.
+- 📰 Canais de notícias.
+- 🧸 Canais infantis.
+- 🌎 Canais de documentários.
+- 🎭 Canais de entretenimento.
+- ⚽ Canais esportivos.
 
 ## ⚽ Futebol Ao Vivo
 
-Não perca os principais acontecimentos do futebol nacional e internacional.
+Acompanhe o futebol nacional e internacional, com competições das principais ligas e campeonatos do mundo.
 
-Acompanhe partidas, competições, campeonatos e eventos esportivos de diferentes países.
+### 🇧🇷 Brasil
 
-### 🌍 Principais Ligas e Campeonatos
+- [Brasileirão Série A](https://9max.vip).
+- [Brasileirão Série B](https://9max.vip).
+- [Brasileirão Série C](https://9max.vip).
+- [Brasileirão Série D](https://9max.vip).
+- [Copa do Brasil](https://9max.vip).
+- [Supercopa do Brasil](https://9max.vip).
+- [Campeonatos Estaduais](https://9max.vip).
 
-**Inglaterra**
+### 🏴 Inglaterra
 
-- Premier League.
-- Championship.
-- FA Cup.
-- EFL Cup.
+- [Premier League](https://9max.vip).
+- [Championship](https://9max.vip).
+- [League One](https://9max.vip).
+- [League Two](https://9max.vip).
+- [FA Cup](https://9max.vip).
+- [EFL Cup](https://9max.vip).
+- [Community Shield](https://9max.vip).
 
-**Espanha**
+### 🇪🇸 Espanha
 
-- La Liga.
-- La Liga 2.
-- Copa del Rey.
-- Supercopa da Espanha.
+- [La Liga](https://9max.vip).
+- [La Liga 2](https://9max.vip).
+- [Copa del Rey](https://9max.vip).
+- [Supercopa da Espanha](https://9max.vip).
 
-**Itália**
+### 🇮🇹 Itália
 
-- Serie A.
-- Serie B.
-- Coppa Italia.
-- Supercopa Italiana.
+- [Serie A](https://9max.vip).
+- [Serie B](https://9max.vip).
+- [Coppa Italia](https://9max.vip).
+- [Supercopa Italiana](https://9max.vip).
 
-**Alemanha**
+### 🇩🇪 Alemanha
 
-- Bundesliga.
--
+- [Bundesliga](https://9max.vip).
+- [2. Bundesliga](https://9max.vip).
+- [3. Liga](https://9max.vip).
+- [DFB-Pokal](https://9max.vip).
+- [Supercopa da Alemanha](https://9max.vip).
 
-  2. Bundesliga.
-- DFB-Pokal.
+### 🇫🇷 França
 
-**França**
+- [Ligue 1](https://9max.vip).
+- [Ligue 2](https://9max.vip).
+- [Coupe de France](https://9max.vip).
+- [Trophée des Champions](https://9max.vip).
 
-- Ligue 1.
-- Ligue 2.
-- Copa da França.
+### 🇵🇹 Portugal
 
-**Portugal**
+- [Primeira Liga](https://9max.vip).
+- [Segunda Liga](https://9max.vip).
+- [Taça de Portugal](https://9max.vip).
+- [Taça da Liga](https://9max.vip).
+- [Supertaça Cândido de Oliveira](https://9max.vip).
 
-- Primeira Liga.
-- Segunda Liga.
-- Taça de Portugal.
+### 🌍 Competições Internacionais
 
-**Brasil**
+- [UEFA Champions League](https://9max.vip).
+- [UEFA Europa League](https://9max.vip).
+- [UEFA Conference League](https://9max.vip).
+- [Copa Libertadores](https://9max.vip).
+- [Copa Sul-Americana](https://9max.vip).
+- [Recopa Sul-Americana](https://9max.vip).
+- [Mundial de Clubes](https://9max.vip).
+- [Copa Intercontinental](https://9max.vip).
 
-- Brasileirão Série A.
-- Brasileirão Série B.
-- Brasileirão Série C.
-- Copa do Brasil.
-- Campeonatos Estaduais.
+### 🌎 Seleções
 
-**Competições Internacionais**
+- [Copa do Mundo](https://9max.vip).
+- [Eliminatórias da Copa](https://9max.vip).
+- [Eurocopa](https://9max.vip).
+- [Copa América](https://9max.vip).
+- [Copa Africana de Nações](https://9max.vip).
+- [Copa Asiática](https://9max.vip).
+- [Liga das Nações](https://9max.vip).
+- [Amistosos Internacionais](https://9max.vip).
 
-- UEFA Champions League.
-- UEFA Europa League.
-- UEFA Conference League.
-- Copa Libertadores.
-- Copa Sul-Americana.
-- Mundial de Clubes.
-- Copa do Mundo.
-- Eurocopa.
-- Copa América.
-- Eliminatórias.
+## 🏆 Outros Esportes
 
-### 🏆 Outras Modalidades Esportivas
+- [🏀 Basquete](https://9max.vip).
+- [🏆 NBA](https://9max.vip).
+- [🎾 Tênis](https://9max.vip).
+- [🏐 Vôlei](https://9max.vip).
+- [🏎️ Fórmula 1](https://9max.vip).
+- [🥊 UFC](https://9max.vip).
+- [🥋 Artes marciais](https://9max.vip).
+- [🏁 Automobilismo](https://9max.vip).
+- [🌎 Competições internacionais](https://9max.vip).
 
-- Basquete.
-- NBA.
-- Tênis.
-- Vôlei.
-- Fórmula 1.
-- UFC.
-- Lutas.
-- Esportes internacionais.
-
-## ✨ Principais Funcionalidades
+## ✨ Funcionalidades
 
 - Interface moderna e intuitiva.
 - Navegação rápida e organizada.
 - Catálogo de filmes e séries.
 - Reprodução de vídeos online.
-- Canais de TV ao vivo.
-- Futebol e eventos esportivos.
-- Organização por categorias.
+- Canais de televisão.
+- Futebol ao vivo.
+- Diversas ligas e competições.
+- Categorias organizadas.
 - Pesquisa de conteúdos.
 - Sistema de favoritos.
 - Histórico de reprodução.
 - Suporte a diferentes resoluções.
-- Compatibilidade com dispositivos móveis.
-- Atualização do catálogo.
-- Experiência otimizada para telas grandes.
+- Atualizações de conteúdo.
+- Compatibilidade com diferentes dispositivos.
 
 ## 📱 Compatibilidade
-
-O aplicativo foi pensado para oferecer uma experiência acessível em diferentes dispositivos.
 
 - Smartphones Android.
 - Tablets.
@@ -161,35 +173,35 @@ O aplicativo foi pensado para oferecer uma experiência acessível em diferentes
 - TV Box.
 - Smart TVs compatíveis.
 
-## 🎨 Interface e Experiência
+## 🎯 Categorias Principais
 
-O StreamPlay possui uma interface desenvolvida para facilitar o acesso aos conteúdos.
-
-Sua organização permite navegar rapidamente entre as principais áreas:
-
-1. Início.
-2. Filmes.
-3. Séries.
-4. TV ao vivo.
-5. Futebol.
-6. Esportes.
-7. Favoritos.
-8. Configurações.
+| Categoria | Conteúdo |
+|---|---|
+| 🎬 Filmes | Filmes nacionais e internacionais |
+| 📺 Séries | Séries, temporadas e episódios |
+| 📡 TV | Canais de televisão online |
+| ⚽ Futebol | Partidas e campeonatos ao vivo |
+| 🏀 Esportes | Diversas modalidades esportivas |
+| ⭐ Favoritos | Seus conteúdos preferidos |
 
 ## 🚀 Nosso Objetivo
 
-Oferecer uma experiência completa de entretenimento digital, reunindo diferentes modalidades de conteúdo em uma plataforma prática, moderna e acessível.
+Proporcionar uma experiência completa de entretenimento digital, reunindo diferentes conteúdos em uma única plataforma.
 
-Seja para assistir a um filme, acompanhar sua série favorita, assistir televisão ou torcer pelo seu time, o StreamPlay busca proporcionar entretenimento em qualquer momento.
+Seja para assistir a um filme, acompanhar uma série, assistir televisão ou torcer pelo seu time favorito, o StreamPlay oferece um ambiente organizado para aproveitar seus momentos de lazer.
 
 ## ⚖️ Aviso Legal
 
-O aplicativo funciona como uma plataforma de acesso e organização de conteúdos digitais.
+Destinado à organização e reprodução de conteúdos disponibilizados por fontes autorizadas.
 
-A disponibilidade de filmes, séries, canais e transmissões esportivas depende de fontes autorizadas e dos respectivos direitos de distribuição.
+A disponibilização de filmes, séries, canais e transmissões esportivas deve respeitar os direitos autorais e as licenças de distribuição dos respectivos titulares.
 
-O aplicativo não reivindica propriedade sobre conteúdos de terceiros. Cada conteúdo deve ser disponibilizado mediante autorização dos respectivos titulares dos direitos.
+O aplicativo não reivindica propriedade sobre conteúdos de terceiros.
 
-## ❤️ Entretenimento em um só lugar!
+---
 
-**StreamPlay — Seu mundo de entretenimento, onde você estiver!**
+**Seu entretenimento favorito em um só lugar!**
+
+🎬 Filmes | 📺 Séries | 📡 TV Online | ⚽ Futebol Ao Vivo
+
+Escolha a versão correspondente à arquitetura do seu dispositivo. A página apresenta opções Universal, ARM64, ARM32 e x86 para emuladores.
