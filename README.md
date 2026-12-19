@@ -13,10 +13,10 @@ Tenha acesso a diferentes categorias de entretenimento diretamente pelo seu disp
 Com navegação simples e organizada, você encontra seus conteúdos favoritos com facilidade, acompanha eventos esportivos e aproveita uma experiência de streaming em um único aplicativo.
 
 ## 🎥 Filmes
-- [Assistir Vingadores Doomsday Dublado Online](https://9max.vip/assistir/pobretv-vingadores-doomsday-dublado-1003596--115101114105101050048050054/)
-- [ Assistir Vingadores Doutor Destino Dublado Online](https://9max.vip/assistir/pobretv-vingadores-doutor-destino-dublado-1769016--115101114105101050048050054/)
-- [Assistir Duna Parte Online](https://9max.vip/assistir/pobretv-duna-parte-3-dublado-1170608--109111118105101050048050054/)
-- [Assistir Harry Potter Serie Dublado Online](https://9max.vip/assistir/pobretv-harry-potter-serie-dublado-224377--115101114105101050048049056/)
+- [Assistir Vingadores Doomsday Dublado Online](https://9max.vip/assistir/vingadores-doomsday-dublado-93224/)
+- [ Assistir Vingadores Doutor Destino Dublado Online](https://9max.vip/assistir/vingadores-doutor-destino-dublado-93224/)
+- [Assistir Duna Parte Online](https://9max.vip/assistir/duna-parte-tres-dublado-93358/)
+- [Assistir Harry Potter Serie Dublado Online](https://9max.vip/assistir/harry-potter-serie-224377/)
 - [Baixar app de filmes](https://9max.vip)
 - [Baixar app de sereis](https://9max.vip)
 - [Baixar app de tv](https://9max.vip)
