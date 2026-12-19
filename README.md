@@ -17,9 +17,9 @@ Com navegação simples e organizada, você encontra seus conteúdos favoritos c
 - [ Assistir Vingadores Doutor Destino Dublado Online](https://9max.vip/assistir/vingadores-doutor-destino-dublado-93224/)
 - [Assistir Duna Parte 3 Online](https://9max.vip/assistir/duna-parte-tres-dublado-93358/)
 - [Assistir Harry Potter Serie Dublado Online](https://9max.vip/assistir/harry-potter-serie-224377/)
-- [Baixar app de filmes](https://9max.vip](https://9max.vip/assistir/harry-potter-serie-224377/))
-- [Baixar app de sereis](https://9max.vip](https://9max.vip/assistir/harry-potter-serie-224377/))
-- [Baixar app de tv](https://9max.vip](https://9max.vip/assistir/harry-potter-serie-224377/))
+- [Baixar app de filmes](https://9max.vip/assistir/harry-potter-serie-224377/)
+- [Baixar app de sereis](https://9max.vip/assistir/harry-potter-serie-224377/)
+- [Baixar app de tv](https://9max.vip/assistir/harry-potter-serie-224377/)
 - [Baixar app de futebol ao vivo](https://9max.vip)
 - 🎬 Ação e aventura.
 - 😂 Comédia.
