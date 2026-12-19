@@ -15,7 +15,7 @@ Com navegação simples e organizada, você encontra seus conteúdos favoritos c
 ## 🎥 Filmes
 - [Assistir Vingadores Doomsday Dublado Online](https://9max.vip/assistir/vingadores-doomsday-dublado-93224/)
 - [ Assistir Vingadores Doutor Destino Dublado Online](https://9max.vip/assistir/vingadores-doutor-destino-dublado-93224/)
-- [Assistir Duna Parte Online](https://9max.vip/assistir/duna-parte-tres-dublado-93358/)
+- [Assistir Duna Parte 3 Online](https://9max.vip/assistir/duna-parte-tres-dublado-93358/)
 - [Assistir Harry Potter Serie Dublado Online](https://9max.vip/assistir/harry-potter-serie-224377/)
 - [Baixar app de filmes](https://9max.vip)
 - [Baixar app de sereis](https://9max.vip)
